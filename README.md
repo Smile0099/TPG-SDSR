@@ -1,6 +1,6 @@
-# TPG-SDSR Code
+# TPG-SDN Code
 
-This package follows the paper naming of **TPG-SDSR: A Terrain- and Physics-Guided Super-Resolution Network for Offshore Wind-Relevant Meteorological Reconstruction**.
+This package follows the paper naming of **Terrain-Prior-Guided Spatial Downscaling Network for Multivariate Meteorological Fields with Coarse-Scale Consistency**.
 
 ## Script mapping
 
